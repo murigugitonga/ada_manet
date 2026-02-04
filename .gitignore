@@ -1,0 +1,18 @@
+# GNAT / Ada build artifacts
+
+*.o
+*.ali
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.ali
+
+# Build directories
+
+obj/
+bin/
+
+tmp/
+temp/

@@ -1,0 +1,8 @@
+project Manet_Simulator is
+
+   for Source_Dirs use ("src");
+   for Object_Dir use "obj";
+   for Main use ("utils.adb", "main.adb");
+
+end Manet_Simulator;
+
